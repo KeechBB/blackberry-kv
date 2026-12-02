@@ -1,0 +1,83 @@
+{
+  "year": 2026,
+  "month": 12,
+  "matches": [
+    {
+      "id": "2-ra",
+      "day": 2,
+      "timeMsk": "20:00",
+      "timeUtc": "17:00",
+      "opp": "RA",
+      "map": "CSL Narva v1",
+      "size": "16v16",
+      "server": "FCL ARENA #3",
+      "rules": "CSL",
+      "stack": "Junior",
+      "status": "upcoming",
+      "note": "Junior · CSL Narva v1 · R1 0:110 (лог TR3) · R2 идёт · обновлено 21:25 МСК",
+      "mode": "CSL",
+      "r1": "0:110"
+    },
+    {
+      "id": "4-ra",
+      "day": 4,
+      "timeMsk": "20:00",
+      "timeUtc": "17:00",
+      "opp": "RA",
+      "map": "CSL Narva v1",
+      "size": "16v16",
+      "server": "FCL ARENA #3",
+      "rules": "CSL",
+      "stack": "Junior",
+      "status": "upcoming",
+      "note": "Junior · CSL · CSL Narva v1 · 16v16 · 20:00 · сервер FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "CSL"
+    },
+    {
+      "id": "5-fal",
+      "day": 5,
+      "timeMsk": "18:00",
+      "timeUtc": "15:00",
+      "opp": "FAL",
+      "map": "FCL_8x8_Narva_v1",
+      "size": "12v12",
+      "server": "FCL ARENA #3",
+      "rules": "FCL",
+      "stack": "Junior",
+      "status": "upcoming",
+      "note": "Junior · FCL · FCL_8x8_Narva_v1 · 12v12 · 18:00 · сервер FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "FCL"
+    },
+    {
+      "id": "5-fal-2",
+      "day": 5,
+      "timeMsk": "18:00",
+      "timeUtc": "15:00",
+      "opp": "FAL",
+      "map": "FCL_8x8_sanxian_v1",
+      "size": "12v12",
+      "server": "FCL ARENA #3",
+      "rules": "FCL",
+      "stack": "Junior",
+      "status": "upcoming",
+      "note": "Junior · FCL · FCL_8x8_sanxian_v1 · 12v12 · 18:00 · сервер FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "FCL"
+    },
+    {
+      "id": "5-nklv-aut",
+      "day": 5,
+      "timeMsk": "19:00",
+      "timeUtc": "16:00",
+      "clan": "NKLV",
+      "opp": "AuT",
+      "map": "CSL_SkorpoSkirmishv1",
+      "size": "26v26",
+      "server": "FCL ARENA #4",
+      "rules": "CSL",
+      "stack": "—",
+      "status": "upcoming",
+      "note": "чужой КВ · NKLV vs AuT · CSL_SkorpoSkirmishv1 · 26v26 · CSL · FCL ARENA #4 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "CSL"
+    }
+  ]
+}
