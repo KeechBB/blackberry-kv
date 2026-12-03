@@ -13,10 +13,13 @@
       "server": "FCL ARENA #3",
       "rules": "CSL",
       "stack": "Junior",
-      "status": "upcoming",
-      "note": "Junior · CSL Narva v1 · R1 0:110 (лог TR3) · R2 идёт · обновлено 21:25 МСК",
+      "status": "lose",
+      "note": "Junior · CSL Narva v1 · сумма 0:171 (0:110 · 0:61) · TR3 · R1 BB USA/RA RGF · R2 BB RGF/RA USA",
       "mode": "CSL",
-      "r1": "0:110"
+      "r1": "0:110",
+      "r2": "0:61",
+      "meeting": "0–2",
+      "playersUrl": "data/players/02-ra.json"
     },
     {
       "id": "4-ra",
