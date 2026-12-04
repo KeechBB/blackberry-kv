@@ -82,6 +82,38 @@
       "status": "upcoming",
       "note": "чужой КВ · NKLV vs AuT · CSL_SkorpoSkirmishv1 · 26v26 · CSL · FCL ARENA #4 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
       "mode": "CSL"
+    },
+    {
+      "id": "5-a-brt",
+      "day": 5,
+      "timeMsk": "23:30",
+      "timeUtc": "20:30",
+      "clan": "A",
+      "opp": "BRT",
+      "map": "FCL_8x8_Narva_v1",
+      "size": "8v8",
+      "server": "FCL ARENA #3",
+      "rules": "FCL",
+      "stack": "—",
+      "status": "upcoming",
+      "note": "чужой КВ · A vs BRT · FCL_8x8_Narva_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "FCL"
+    },
+    {
+      "id": "5-a-brt-2",
+      "day": 5,
+      "timeMsk": "23:45",
+      "timeUtc": "20:45",
+      "clan": "A",
+      "opp": "BRT",
+      "map": "FCL_8x8_Sumary_v1",
+      "size": "8v8",
+      "server": "FCL ARENA #3",
+      "rules": "FCL",
+      "stack": "—",
+      "status": "upcoming",
+      "note": "чужой КВ · A vs BRT · FCL_8x8_Sumary_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "FCL"
     }
   ]
 }
