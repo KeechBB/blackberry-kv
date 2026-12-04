@@ -1,0 +1,727 @@
+{
+  "matchId": "4-ra",
+  "opp": "RA",
+  "note": "Авто из логов TR · FCL ARENA #3 (TR3) · сумма 227:0 · source=tr-cw-auto",
+  "source": "tr-cw-auto",
+  "server": "FCL ARENA #3 (TR3)",
+  "map": "CSL Narva Skirmish v1",
+  "r1": [
+    {
+      "nick": "r4mp",
+      "res": 2,
+      "nok": 19,
+      "kills": 17,
+      "deaths": 5,
+      "dmg": 6471,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "bambozy",
+      "res": 3,
+      "nok": 15,
+      "kills": 15,
+      "deaths": 5,
+      "dmg": 6298,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Keech",
+      "res": 0,
+      "nok": 15,
+      "kills": 15,
+      "deaths": 9,
+      "dmg": 7523,
+      "vehicleKills": 5
+    },
+    {
+      "nick": "Diray",
+      "res": 1,
+      "nok": 15,
+      "kills": 10,
+      "deaths": 4,
+      "dmg": 4181,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "LizardWizard",
+      "res": 0,
+      "nok": 11,
+      "kills": 10,
+      "deaths": 1,
+      "dmg": 3559,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "FLEX",
+      "res": 2,
+      "nok": 11,
+      "kills": 9,
+      "deaths": 8,
+      "dmg": 3685,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Trixx",
+      "res": 0,
+      "nok": 9,
+      "kills": 9,
+      "deaths": 4,
+      "dmg": 4971,
+      "vehicleKills": 3
+    },
+    {
+      "nick": "bombak164",
+      "res": 9,
+      "nok": 9,
+      "kills": 7,
+      "deaths": 6,
+      "dmg": 2987,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Scorpion",
+      "res": 0,
+      "nok": 9,
+      "kills": 7,
+      "deaths": 3,
+      "dmg": 2907,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "vasserman",
+      "res": 7,
+      "nok": 7,
+      "kills": 5,
+      "deaths": 5,
+      "dmg": 2120,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Edge_CM",
+      "res": 0,
+      "nok": 5,
+      "kills": 5,
+      "deaths": 6,
+      "dmg": 1751,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Varyag",
+      "res": 0,
+      "nok": 5,
+      "kills": 5,
+      "deaths": 10,
+      "dmg": 1825,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "KillReal",
+      "res": 7,
+      "nok": 6,
+      "kills": 4,
+      "deaths": 4,
+      "dmg": 1944,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Ynur",
+      "res": 0,
+      "nok": 6,
+      "kills": 4,
+      "deaths": 8,
+      "dmg": 1695,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "ZLOBA1917",
+      "res": 1,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 8,
+      "dmg": 1611,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Kosh",
+      "res": 4,
+      "nok": 4,
+      "kills": 4,
+      "deaths": 7,
+      "dmg": 1428,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Trigger",
+      "res": 14,
+      "nok": 5,
+      "kills": 3,
+      "deaths": 7,
+      "dmg": 1437,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Steepich",
+      "res": 3,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 8,
+      "dmg": 724,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Rodnoi",
+      "res": 4,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 5,
+      "dmg": 326,
+      "vehicleKills": 0
+    }
+  ],
+  "r2": [
+    {
+      "nick": "CERBER",
+      "res": 1,
+      "nok": 23,
+      "kills": 18,
+      "deaths": 0,
+      "dmg": 9203,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Diray",
+      "res": 1,
+      "nok": 19,
+      "kills": 16,
+      "deaths": 4,
+      "dmg": 6428,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Tankist",
+      "res": 0,
+      "nok": 17,
+      "kills": 11,
+      "deaths": 3,
+      "dmg": 5727,
+      "vehicleKills": 5
+    },
+    {
+      "nick": "lorgon",
+      "res": 0,
+      "nok": 10,
+      "kills": 11,
+      "deaths": 2,
+      "dmg": 4074,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "vasserman",
+      "res": 2,
+      "nok": 12,
+      "kills": 9,
+      "deaths": 9,
+      "dmg": 3520,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "bambozy",
+      "res": 5,
+      "nok": 14,
+      "kills": 8,
+      "deaths": 3,
+      "dmg": 3170,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "r4mp",
+      "res": 0,
+      "nok": 10,
+      "kills": 7,
+      "deaths": 3,
+      "dmg": 3388,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Bezdarb",
+      "res": 1,
+      "nok": 7,
+      "kills": 6,
+      "deaths": 1,
+      "dmg": 2498,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Trixx",
+      "res": 0,
+      "nok": 6,
+      "kills": 6,
+      "deaths": 1,
+      "dmg": 2310,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "SquirieZzz",
+      "res": 0,
+      "nok": 4,
+      "kills": 4,
+      "deaths": 7,
+      "dmg": 1298,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "FLEX",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 3,
+      "dmg": 955,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Forks",
+      "res": 4,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 4,
+      "dmg": 668,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Keech",
+      "res": 0,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 6,
+      "dmg": 760,
+      "vehicleKills": 3
+    },
+    {
+      "nick": "Koperor",
+      "res": 0,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 2,
+      "dmg": 960,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "SkiLLeX",
+      "res": 5,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 1,
+      "dmg": 720,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "ZoZo",
+      "res": 1,
+      "nok": 5,
+      "kills": 1,
+      "deaths": 4,
+      "dmg": 1080,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Doc",
+      "res": 5,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 1,
+      "dmg": 720,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "KillReal",
+      "res": 6,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 3,
+      "dmg": 398,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "ZLOBA1917",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 5,
+      "dmg": 0,
+      "vehicleKills": 0
+    }
+  ],
+  "oppR1": [
+    {
+      "nick": "PANDA_646",
+      "res": 0,
+      "nok": 20,
+      "kills": 14,
+      "deaths": 10,
+      "dmg": 5956,
+      "vehicleKills": 2
+    },
+    {
+      "nick": "rymiT0",
+      "res": 0,
+      "nok": 11,
+      "kills": 9,
+      "deaths": 6,
+      "dmg": 4998,
+      "vehicleKills": 1
+    },
+    {
+      "nick": "лютый",
+      "res": 0,
+      "nok": 15,
+      "kills": 8,
+      "deaths": 7,
+      "dmg": 4432,
+      "vehicleKills": 6
+    },
+    {
+      "nick": "lurz",
+      "res": 0,
+      "nok": 14,
+      "kills": 8,
+      "deaths": 12,
+      "dmg": 3513,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "sHE_beLIEveD",
+      "res": 0,
+      "nok": 13,
+      "kills": 8,
+      "deaths": 5,
+      "dmg": 3438,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "LICHER",
+      "res": 0,
+      "nok": 7,
+      "kills": 7,
+      "deaths": 5,
+      "dmg": 2554,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "ИВАНЫЧ",
+      "res": 0,
+      "nok": 6,
+      "kills": 7,
+      "deaths": 4,
+      "dmg": 2055,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Dedad",
+      "res": 0,
+      "nok": 10,
+      "kills": 6,
+      "deaths": 10,
+      "dmg": 2365,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "MKS",
+      "res": 0,
+      "nok": 8,
+      "kills": 6,
+      "deaths": 9,
+      "dmg": 2498,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Trix",
+      "res": 0,
+      "nok": 7,
+      "kills": 6,
+      "deaths": 5,
+      "dmg": 2985,
+      "vehicleKills": 2
+    },
+    {
+      "nick": "Westikツ",
+      "res": 0,
+      "nok": 9,
+      "kills": 5,
+      "deaths": 8,
+      "dmg": 2232,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "󠁳Сися",
+      "res": 0,
+      "nok": 7,
+      "kills": 5,
+      "deaths": 6,
+      "dmg": 2013,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Морда",
+      "res": 0,
+      "nok": 6,
+      "kills": 5,
+      "deaths": 11,
+      "dmg": 2679,
+      "vehicleKills": 1
+    },
+    {
+      "nick": "Eppi",
+      "res": 0,
+      "nok": 7,
+      "kills": 4,
+      "deaths": 9,
+      "dmg": 2301,
+      "vehicleKills": 2
+    },
+    {
+      "nick": "Johny-47",
+      "res": 0,
+      "nok": 6,
+      "kills": 4,
+      "deaths": 5,
+      "dmg": 1208,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "never trust",
+      "res": 0,
+      "nok": 9,
+      "kills": 3,
+      "deaths": 8,
+      "dmg": 1771,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Storm",
+      "res": 0,
+      "nok": 5,
+      "kills": 2,
+      "deaths": 7,
+      "dmg": 1118,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Tanker",
+      "res": 0,
+      "nok": 4,
+      "kills": 2,
+      "deaths": 10,
+      "dmg": 1080,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "VYZEE",
+      "res": 0,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 11,
+      "dmg": 360,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "раздыбайло",
+      "res": 0,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 5,
+      "dmg": 360,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "isaiah",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 1,
+      "dmg": 0,
+      "vehicleKills": 0
+    }
+  ],
+  "oppR2": [
+    {
+      "nick": "sHE_beLIEveD",
+      "res": 0,
+      "nok": 11,
+      "kills": 6,
+      "deaths": 5,
+      "dmg": 2380,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Eppi",
+      "res": 0,
+      "nok": 6,
+      "kills": 6,
+      "deaths": 6,
+      "dmg": 3395,
+      "vehicleKills": 1
+    },
+    {
+      "nick": "never trust",
+      "res": 0,
+      "nok": 12,
+      "kills": 5,
+      "deaths": 10,
+      "dmg": 2149,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "PANDA_646",
+      "res": 0,
+      "nok": 7,
+      "kills": 5,
+      "deaths": 8,
+      "dmg": 2663,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Storm",
+      "res": 0,
+      "nok": 6,
+      "kills": 5,
+      "deaths": 6,
+      "dmg": 1538,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Westikツ",
+      "res": 0,
+      "nok": 6,
+      "kills": 5,
+      "deaths": 10,
+      "dmg": 2133,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "rymiT0",
+      "res": 1,
+      "nok": 5,
+      "kills": 5,
+      "deaths": 5,
+      "dmg": 2050,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "lurz",
+      "res": 0,
+      "nok": 6,
+      "kills": 4,
+      "deaths": 6,
+      "dmg": 1921,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Морда",
+      "res": 0,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 4,
+      "dmg": 1836,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Trix",
+      "res": 0,
+      "nok": 4,
+      "kills": 4,
+      "deaths": 4,
+      "dmg": 3339,
+      "vehicleKills": 2
+    },
+    {
+      "nick": "MKS",
+      "res": 0,
+      "nok": 6,
+      "kills": 3,
+      "deaths": 7,
+      "dmg": 1360,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Johny-47",
+      "res": 0,
+      "nok": 5,
+      "kills": 3,
+      "deaths": 4,
+      "dmg": 1435,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "LICHER",
+      "res": 0,
+      "nok": 5,
+      "kills": 3,
+      "deaths": 3,
+      "dmg": 1288,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "лютый",
+      "res": 0,
+      "nok": 4,
+      "kills": 2,
+      "deaths": 7,
+      "dmg": 985,
+      "vehicleKills": 1
+    },
+    {
+      "nick": "󠁳Сися",
+      "res": 0,
+      "nok": 4,
+      "kills": 2,
+      "deaths": 7,
+      "dmg": 1138,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Dedad",
+      "res": 0,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 6,
+      "dmg": 825,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "Tanker",
+      "res": 0,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 9,
+      "dmg": 798,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "VYZEE",
+      "res": 0,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 6,
+      "dmg": 463,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "раздыбайло",
+      "res": 0,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 1,
+      "dmg": 401,
+      "vehicleKills": 0
+    },
+    {
+      "nick": "ИВАНЫЧ",
+      "res": 0,
+      "nok": 1,
+      "kills": 0,
+      "deaths": 8,
+      "dmg": 186,
+      "vehicleKills": 0
+    }
+  ]
+}
