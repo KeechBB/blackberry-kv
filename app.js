@@ -30,7 +30,7 @@
   const TIERS_URL = "data/tiers.json";
   const FACTIONS_URL = "data/factions.json";
   const DATA_VER =
-    new URLSearchParams(location.search).get("v") || "20261125-nklv-hell-r2";
+    new URLSearchParams(location.search).get("v") || "20261204-ra-r1-73-0";
 
   /** Пагинация таблиц (один скролл страницы, без max-height у .table-scroll). */
   const PAGE_CW_MATCHES = 15;
@@ -1002,13 +1002,24 @@
     }
   }
 
+  /** Нашивка из кастомизации профиля (nick-patches.json). */
   function nickPatchHtml(nick) {
     const p = nickPatchesByKey.get(nickKey(nick));
-    if (!p || !p.url) return "";
-    const tip = escapeHtml(p.tip || "");
+    if (!p || !p.url || !p.patchId) return "";
+    const tipRaw = String(p.tip || "").trim();
+    const parts = tipRaw.split(" · ");
+    const title = (parts[0] || tipRaw).trim();
+    const subtitle = parts.slice(1).join(" · ").trim();
     const url = escapeHtml(resolvePatchUrl(p.url));
     const patchId = escapeHtml(String(p.patchId || ""));
-    return `<button type="button" class="nick-patch-mark" data-patch-id="${patchId}" aria-label="${tip}"><span class="nick-patch-mark-art" style="background-image:url('${url}')" aria-hidden="true"></span></button>`;
+    const aria = escapeHtml(tipRaw || title);
+    return (
+      `<button type="button" class="nick-patch-mark nick-patch-flat" data-patch-id="${patchId}"` +
+      ` data-tip-title="${escapeHtml(title)}" data-tip-sub="${escapeHtml(subtitle)}"` +
+      ` aria-label="${aria}">` +
+      `<span class="nick-patch-mark-art" style="background-image:url('${url}')" aria-hidden="true"></span>` +
+      `</button>`
+    );
   }
 
   /** styleId из nick-patches.json > CSS-класс (как profileNickStyles на платформе). */
@@ -1017,9 +1028,11 @@
     "hw2-violet-gothic": "is-halloween-gothic",
   };
 
-  function nickLinkHtml(nick) {
+  /** opts.showPatch — только рейтинг тренировок (как паблик). КВ — без нашивок. */
+  function nickLinkHtml(nick, opts) {
     const label = displayNick(nick) || nick || "—";
-    const patch = nickPatchHtml(nick);
+    const showPatch = Boolean(opts && opts.showPatch);
+    const patch = showPatch ? nickPatchHtml(nick) : "";
     const customization = nickPatchesByKey.get(nickKey(nick));
     const styleId = String(customization?.styleId || "").trim();
     const styleCls = NICK_STYLE_CLASS[styleId] || "";
@@ -1056,7 +1069,11 @@
   function showNickPatchTip(btn) {
     if (!btn) return;
     const tip = ensureNickPatchTip();
-    tip.textContent = btn.getAttribute("aria-label") || "";
+    const title = btn.getAttribute("data-tip-title") || btn.getAttribute("aria-label") || "";
+    const sub = btn.getAttribute("data-tip-sub") || "";
+    tip.innerHTML =
+      `<strong class="nick-patch-tip-title">${escapeHtml(title)}</strong>` +
+      (sub ? `<span class="nick-patch-tip-sub">${escapeHtml(sub)}</span>` : "");
     const r = btn.getBoundingClientRect();
     tip.style.left = `${r.left + r.width / 2}px`;
     tip.style.top = `${r.top}px`;
@@ -3052,7 +3069,7 @@
         <td class="ctr col-place">${p.place != null ? p.place : "—"}</td>
         <td class="ctr col-rank"><div class="rank-cell"><span class="rank-badge rank-badge-wide rank-${escapeHtml(p.rankKey || "iron")}">${escapeHtml(p.pwrLabel || "—")}${p.predatorPlace != null ? `<br /><small>#${p.predatorPlace}</small>` : ""}</span></div></td>
         <td class="ctr col-pwr">${p.rp != null ? p.rp : "—"}</td>
-        <td class="col-nick">${nickLinkHtml(p.nick)}</td>
+        <td class="col-nick">${nickLinkHtml(p.nick, { showPatch: true })}</td>
         <td class="ctr col-tag">${escapeHtml(p.clan || "—")}</td>
         <td class="ctr">${p.games}</td>
         <td class="ctr">${p.winPct != null ? `${p.winPct}%` : "—"}</td>

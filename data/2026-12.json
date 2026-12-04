@@ -33,8 +33,9 @@
       "rules": "CSL",
       "stack": "Junior",
       "status": "upcoming",
-      "note": "Junior · CSL · CSL Narva v1 · 16v16 · 20:00 · сервер FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
-      "mode": "CSL"
+      "note": "Junior · CSL Narva · R1 73:0 (BB USA / RA RGF · конец 20:50 · лог TR3) · R2 идёт · FCL ARENA #3",
+      "mode": "CSL",
+      "r1": "73:0"
     },
     {
       "id": "5-fal",
