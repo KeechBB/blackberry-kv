@@ -52,8 +52,9 @@
       "rules": "FCL",
       "stack": "Junior",
       "status": "upcoming",
-      "note": "Junior · FCL Narva · 12v12 · FCL ARENA #3 · R1 идёт · TR3",
-      "mode": "FCL"
+      "note": "Junior · FCL Narva · TR3 · R1 57:0 (BB USA) · R2 идёт",
+      "mode": "FCL",
+      "r1": "57:0"
     },
     {
       "id": "5-fal-2",
