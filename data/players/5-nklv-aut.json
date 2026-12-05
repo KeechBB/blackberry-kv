@@ -2,7 +2,7 @@
   "matchId": "5-nklv-aut",
   "clan": "NKLV",
   "opp": "AuT",
-  "note": "чужой КВ · CSL Skorpo Skirmish v1 · BSS Custom 2 · 19:00 · R1 AuT win · NKLV 0 тикетов · тикеты AuT со вкладки СЧЁТ не видны · CAM skip · NO SCOUT · NO MEETINGS",
+  "note": "чужой КВ · CSL Skorpo Skirmish v1 · BSS Custom 2 · 19:00 · R1 AuT win NKLV 0:? · R2 AuT win 0:186 · сумма ? · раунды 0–2 · встреча 0–2 · R2 стата частичная (нет скролла) · CAM skip · NO SCOUT · NO MEETINGS",
   "server": "BSS Custom 2",
   "map": "CSL Skorpo Skirmish v1",
   "r1": [
@@ -283,8 +283,139 @@
       "vehicleKills": 7
     }
   ],
-  "r2": [],
-  "oppR2": [],
+  "r2": [
+    {
+      "nick": "Kael'thas",
+      "res": 1,
+      "nok": 1,
+      "kills": 0,
+      "deaths": 2,
+      "dmg": 25
+    },
+    {
+      "nick": "Hampton",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 3,
+      "dmg": 15
+    },
+    {
+      "nick": "SpokSL",
+      "res": 1,
+      "nok": 6,
+      "kills": 6,
+      "deaths": 3,
+      "dmg": 172
+    },
+    {
+      "nick": "Башмак в клетке",
+      "res": 1,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 1,
+      "dmg": 3
+    },
+    {
+      "nick": "KIM",
+      "res": 0,
+      "nok": 11,
+      "kills": 7,
+      "deaths": 3,
+      "dmg": 230
+    }
+  ],
+  "oppR2": [
+    {
+      "nick": "SSF LICHER",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 2,
+      "dmg": 96
+    },
+    {
+      "nick": "VEX",
+      "res": 1,
+      "nok": 10,
+      "kills": 8,
+      "deaths": 4,
+      "dmg": 224
+    },
+    {
+      "nick": "vida",
+      "res": 1,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 6,
+      "dmg": 70
+    },
+    {
+      "nick": "Gudtoprizrak",
+      "res": 0,
+      "nok": 12,
+      "kills": 6,
+      "deaths": 5,
+      "dmg": 241
+    },
+    {
+      "nick": "Pinkie",
+      "res": 11,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 3,
+      "dmg": 92
+    },
+    {
+      "nick": "iomayo",
+      "res": 0,
+      "nok": 12,
+      "kills": 10,
+      "deaths": 1,
+      "dmg": 233
+    },
+    {
+      "nick": "набираю форму",
+      "res": 8,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 2,
+      "dmg": 67
+    },
+    {
+      "nick": "six seven",
+      "res": 1,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 3,
+      "dmg": 62
+    },
+    {
+      "nick": "Na_FoXE",
+      "res": 0,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 1,
+      "dmg": 48
+    },
+    {
+      "nick": "ScoreWood",
+      "res": 1,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 0,
+      "dmg": 677,
+      "vehicleKills": 2
+    },
+    {
+      "nick": "медоед",
+      "res": 0,
+      "nok": 9,
+      "kills": 8,
+      "deaths": 1,
+      "dmg": 200
+    }
+  ],
   "mvp": {
     "r1": {
       "medic": [
@@ -301,10 +432,18 @@
       ]
     },
     "r2": {
-      "medic": [],
-      "killer": [],
-      "damage": [],
-      "antiDeath": []
+      "medic": [
+        "SpokSL"
+      ],
+      "killer": [
+        "KIM"
+      ],
+      "damage": [
+        "KIM"
+      ],
+      "antiDeath": [
+        "Hampton"
+      ]
     }
   },
   "details": {
@@ -312,7 +451,13 @@
       "tickets": "0:?",
       "note": "AuT win · NKLV 0 · точный счёт AuT нужен с ИТОГИ"
     },
-    "r2": {},
-    "total": {}
+    "r2": {
+      "tickets": "0:186",
+      "note": "AuT USA win · NKLV RGF 0 · partial roster (один скрин без скролла)"
+    },
+    "total": {
+      "tickets": "0:? + 0:186",
+      "note": "встреча 0–2 AuT · сумма тикетов за AuT (R1 AuT tickets неизвестны)"
+    }
   }
 }

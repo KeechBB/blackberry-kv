@@ -2602,10 +2602,18 @@
         ]
       },
       "r2": {
-        "medic": [],
-        "killer": [],
-        "damage": [],
-        "antiDeath": []
+        "medic": [
+          "SpokSL"
+        ],
+        "killer": [
+          "KIM"
+        ],
+        "damage": [
+          "KIM"
+        ],
+        "antiDeath": [
+          "Hampton"
+        ]
       }
     }
   ],
@@ -4046,7 +4054,7 @@
       "mvpMedic": 2,
       "mvpKiller": 0,
       "mvpDamage": 0,
-      "antiDeath": 2,
+      "antiDeath": 3,
       "awards": [
         {
           "matchId": "13-nklv-fal-2",
@@ -4077,6 +4085,14 @@
           "day": 25,
           "opp": "ХУХ",
           "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
+          "round": "r2",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
         }
@@ -4236,8 +4252,8 @@
     },
     "KIM": {
       "mvpMedic": 0,
-      "mvpKiller": 1,
-      "mvpDamage": 1,
+      "mvpKiller": 2,
+      "mvpDamage": 2,
       "antiDeath": 0,
       "awards": [
         {
@@ -4253,6 +4269,22 @@
           "day": 13,
           "opp": "FAL",
           "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
+          "round": "r2",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
+          "round": "r2",
           "type": "damage",
           "label": "MVP War-Score"
         }
@@ -6027,7 +6059,7 @@
       ]
     },
     "SpokSL": {
-      "mvpMedic": 0,
+      "mvpMedic": 1,
       "mvpKiller": 5,
       "mvpDamage": 5,
       "antiDeath": 1,
@@ -6119,6 +6151,14 @@
           "round": "r1",
           "type": "damage",
           "label": "MVP War-Score"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
+          "round": "r2",
+          "type": "medic",
+          "label": "MVP Medic"
         }
       ]
     },

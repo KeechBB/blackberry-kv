@@ -90,11 +90,13 @@
       "server": "BSS Custom 2",
       "rules": "CSL",
       "stack": "—",
-      "status": "live",
-      "note": "чужой КВ · NKLV vs AuT · CSL Skorpo Skirmish v1 · 26v26 · CSL · BSS Custom 2 · R1 AuT win · NKLV 0 · тикеты AuT ? (нужны ИТОГИ) · стата R1 · NO SCOUT · NO MEETINGS",
+      "status": "lose",
+      "note": "чужой КВ · NKLV vs AuT · CSL Skorpo Skirmish v1 · 26v26 · CSL · BSS Custom 2 · R1 0:? AuT · R2 0:186 AuT · сумма тикетов за AuT · раунды 0–2 · встреча 0–2 · R2 стата частичная · NO SCOUT · NO MEETINGS",
       "mode": "CSL",
       "r1": "0:?",
-      "playersUrl": "data/players/5-nklv-aut.json"
+      "playersUrl": "data/players/5-nklv-aut.json",
+      "r2": "0:186",
+      "meeting": "0–2"
     },
     {
       "id": "5-a-brt",
