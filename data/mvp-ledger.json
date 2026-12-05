@@ -2243,6 +2243,74 @@
       }
     },
     {
+      "id": "26-nklv-lk-2",
+      "day": 26,
+      "opp": "LK",
+      "meeting": "2–0",
+      "r1": {
+        "medic": [
+          "tRayQ1"
+        ],
+        "killer": [
+          "hennow"
+        ],
+        "damage": [
+          "hennow"
+        ],
+        "antiDeath": [
+          "hennow"
+        ]
+      },
+      "r2": {
+        "medic": [
+          "tRayQ1"
+        ],
+        "killer": [
+          "SpokSL"
+        ],
+        "damage": [
+          "SpokSL"
+        ],
+        "antiDeath": [
+          "GuzzLifter"
+        ]
+      }
+    },
+    {
+      "id": "26-nklv-lk",
+      "day": 26,
+      "opp": "LK",
+      "meeting": "2–0",
+      "r1": {
+        "medic": [
+          "tRayQ1"
+        ],
+        "killer": [
+          "SpokSL"
+        ],
+        "damage": [
+          "SpokSL"
+        ],
+        "antiDeath": [
+          "гундрик (no prime)"
+        ]
+      },
+      "r2": {
+        "medic": [
+          "Nicolas"
+        ],
+        "killer": [
+          "SpokSL"
+        ],
+        "damage": [
+          "SpokSL"
+        ],
+        "antiDeath": [
+          "hennow"
+        ]
+      }
+    },
+    {
       "id": "27-sph",
       "day": 27,
       "opp": "SPH",
@@ -2410,6 +2478,134 @@
         "antiDeath": [
           "VET"
         ]
+      }
+    },
+    {
+      "id": "4-ra",
+      "day": null,
+      "opp": "RA",
+      "meeting": null,
+      "r1": {
+        "medic": [
+          "Trigger"
+        ],
+        "killer": [
+          "r4mp"
+        ],
+        "damage": [
+          "Keech"
+        ],
+        "antiDeath": [
+          "Varyag"
+        ]
+      },
+      "r2": {
+        "medic": [
+          "KillReal"
+        ],
+        "killer": [
+          "CERBER"
+        ],
+        "damage": [
+          "CERBER"
+        ],
+        "antiDeath": [
+          "vasserman"
+        ]
+      }
+    },
+    {
+      "id": "5-fal-2",
+      "day": null,
+      "opp": "FAL",
+      "meeting": null,
+      "r1": {
+        "medic": [
+          "MORBIUS"
+        ],
+        "killer": [
+          "tank2284"
+        ],
+        "damage": [
+          "tank2284"
+        ],
+        "antiDeath": [
+          "Rodnoi"
+        ]
+      },
+      "r2": {
+        "medic": [
+          "Bezdarb"
+        ],
+        "killer": [
+          "Animo"
+        ],
+        "damage": [
+          "Animo"
+        ],
+        "antiDeath": [
+          "bambozy"
+        ]
+      }
+    },
+    {
+      "id": "5-fal",
+      "day": null,
+      "opp": "FAL",
+      "meeting": null,
+      "r1": {
+        "medic": [
+          "Trigger"
+        ],
+        "killer": [
+          "LordWolf"
+        ],
+        "damage": [
+          "LordWolf"
+        ],
+        "antiDeath": [
+          "tank2284"
+        ]
+      },
+      "r2": {
+        "medic": [
+          "Bezdarb"
+        ],
+        "killer": [
+          "bambozy"
+        ],
+        "damage": [
+          "bambozy"
+        ],
+        "antiDeath": [
+          "Bezdarb"
+        ]
+      }
+    },
+    {
+      "id": "5-nklv-aut",
+      "day": null,
+      "opp": "AuT",
+      "meeting": null,
+      "r1": {
+        "medic": [
+          "Башмак в клетке"
+        ],
+        "killer": [
+          "Eastt"
+        ],
+        "damage": [
+          "SpokSL"
+        ],
+        "antiDeath": [
+          "Sceef the Maid"
+        ]
+      },
+      "r2": {
+        "medic": [],
+        "killer": [],
+        "damage": [],
+        "antiDeath": []
       }
     }
   ],
@@ -2638,6 +2834,30 @@
         }
       ]
     },
+    "Animo": {
+      "mvpMedic": 0,
+      "mvpKiller": 1,
+      "mvpDamage": 1,
+      "antiDeath": 0,
+      "awards": [
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "damage",
+          "label": "MVP War-Score"
+        }
+      ]
+    },
     "Archi": {
       "mvpMedic": 1,
       "mvpKiller": 0,
@@ -2846,6 +3066,38 @@
         }
       ]
     },
+    "Bezdarb": {
+      "mvpMedic": 2,
+      "mvpKiller": 0,
+      "mvpDamage": 0,
+      "antiDeath": 1,
+      "awards": [
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        }
+      ]
+    },
     "Bks": {
       "mvpMedic": 2,
       "mvpKiller": 0,
@@ -2984,8 +3236,8 @@
     },
     "CERBER": {
       "mvpMedic": 0,
-      "mvpKiller": 0,
-      "mvpDamage": 0,
+      "mvpKiller": 1,
+      "mvpDamage": 1,
       "antiDeath": 1,
       "awards": [
         {
@@ -2995,6 +3247,22 @@
           "round": "r2",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r2",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r2",
+          "type": "damage",
+          "label": "MVP War-Score"
         }
       ]
     },
@@ -3360,7 +3628,7 @@
     },
     "Eastt": {
       "mvpMedic": 0,
-      "mvpKiller": 1,
+      "mvpKiller": 2,
       "mvpDamage": 1,
       "antiDeath": 1,
       "awards": [
@@ -3384,6 +3652,14 @@
           "matchId": "25-nklv-huh-narva",
           "day": 25,
           "opp": "ХУХ",
+          "round": "r1",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
           "round": "r1",
           "type": "killer",
           "label": "MVP Killer"
@@ -3734,6 +4010,22 @@
         }
       ]
     },
+    "GuzzLifter": {
+      "mvpMedic": 0,
+      "mvpKiller": 0,
+      "mvpDamage": 0,
+      "antiDeath": 1,
+      "awards": [
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        }
+      ]
+    },
     "HSVarvar": {
       "mvpMedic": 0,
       "mvpKiller": 0,
@@ -4017,7 +4309,7 @@
     "Keech": {
       "mvpMedic": 0,
       "mvpKiller": 4,
-      "mvpDamage": 6,
+      "mvpDamage": 7,
       "antiDeath": 5,
       "awards": [
         {
@@ -4139,11 +4431,19 @@
           "round": "r1",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
         }
       ]
     },
     "KillReal": {
-      "mvpMedic": 6,
+      "mvpMedic": 7,
       "mvpKiller": 0,
       "mvpDamage": 0,
       "antiDeath": 1,
@@ -4201,6 +4501,14 @@
           "day": 26,
           "opp": "20Royals",
           "round": "r1",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r2",
           "type": "medic",
           "label": "MVP Medic"
         }
@@ -4584,8 +4892,8 @@
     },
     "LordWolf": {
       "mvpMedic": 0,
-      "mvpKiller": 1,
-      "mvpDamage": 1,
+      "mvpKiller": 2,
+      "mvpDamage": 2,
       "antiDeath": 6,
       "awards": [
         {
@@ -4651,11 +4959,27 @@
           "round": "r2",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
         }
       ]
     },
     "MORBIUS": {
-      "mvpMedic": 0,
+      "mvpMedic": 1,
       "mvpKiller": 0,
       "mvpDamage": 0,
       "antiDeath": 3,
@@ -4683,6 +5007,14 @@
           "round": "r1",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
+          "type": "medic",
+          "label": "MVP Medic"
         }
       ]
     },
@@ -5110,6 +5442,22 @@
         }
       ]
     },
+    "Nicolas": {
+      "mvpMedic": 1,
+      "mvpKiller": 0,
+      "mvpDamage": 0,
+      "antiDeath": 0,
+      "awards": [
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
+          "type": "medic",
+          "label": "MVP Medic"
+        }
+      ]
+    },
     "Oguzok": {
       "mvpMedic": 3,
       "mvpKiller": 1,
@@ -5406,6 +5754,22 @@
         }
       ]
     },
+    "Rodnoi": {
+      "mvpMedic": 0,
+      "mvpKiller": 0,
+      "mvpDamage": 0,
+      "antiDeath": 1,
+      "awards": [
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        }
+      ]
+    },
     "Runetik": {
       "mvpMedic": 0,
       "mvpKiller": 0,
@@ -5570,12 +5934,20 @@
       "mvpMedic": 0,
       "mvpKiller": 0,
       "mvpDamage": 0,
-      "antiDeath": 1,
+      "antiDeath": 2,
       "awards": [
         {
           "matchId": "25-nklv-huh",
           "day": 25,
           "opp": "ХУХ",
+          "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
           "round": "r1",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
@@ -5656,8 +6028,8 @@
     },
     "SpokSL": {
       "mvpMedic": 0,
-      "mvpKiller": 2,
-      "mvpDamage": 1,
+      "mvpKiller": 5,
+      "mvpDamage": 5,
       "antiDeath": 1,
       "awards": [
         {
@@ -5688,6 +6060,62 @@
           "matchId": "25-nklv-huh",
           "day": 25,
           "opp": "ХУХ",
+          "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
           "round": "r1",
           "type": "damage",
           "label": "MVP War-Score"
@@ -6119,7 +6547,7 @@
       ]
     },
     "Trigger": {
-      "mvpMedic": 1,
+      "mvpMedic": 3,
       "mvpKiller": 0,
       "mvpDamage": 0,
       "antiDeath": 3,
@@ -6153,6 +6581,22 @@
           "day": 17,
           "opp": "ALPHA",
           "round": "r2",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r1",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
           "type": "medic",
           "label": "MVP Medic"
         }
@@ -6354,7 +6798,7 @@
       "mvpMedic": 2,
       "mvpKiller": 0,
       "mvpDamage": 0,
-      "antiDeath": 0,
+      "antiDeath": 1,
       "awards": [
         {
           "matchId": "18-sph",
@@ -6371,6 +6815,14 @@
           "round": "r2",
           "type": "medic",
           "label": "MVP Medic"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
         }
       ]
     },
@@ -6736,9 +7188,9 @@
     },
     "bambozy": {
       "mvpMedic": 0,
-      "mvpKiller": 16,
-      "mvpDamage": 14,
-      "antiDeath": 2,
+      "mvpKiller": 17,
+      "mvpDamage": 15,
+      "antiDeath": 3,
       "awards": [
         {
           "matchId": "01-avg",
@@ -6995,6 +7447,30 @@
           "round": "r1",
           "type": "killer",
           "label": "MVP Killer"
+        },
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r2",
+          "type": "damage",
+          "label": "MVP War-Score"
         }
       ]
     },
@@ -7184,15 +7660,47 @@
     },
     "hennow": {
       "mvpMedic": 0,
-      "mvpKiller": 0,
-      "mvpDamage": 0,
-      "antiDeath": 1,
+      "mvpKiller": 1,
+      "mvpDamage": 1,
+      "antiDeath": 3,
       "awards": [
         {
           "matchId": "25-nklv-hell",
           "day": 25,
           "opp": "HELL",
           "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
         }
@@ -7464,7 +7972,7 @@
     },
     "r4mp": {
       "mvpMedic": 4,
-      "mvpKiller": 4,
+      "mvpKiller": 5,
       "mvpDamage": 1,
       "antiDeath": 0,
       "awards": [
@@ -7539,6 +8047,14 @@
           "round": "r2",
           "type": "damage",
           "label": "MVP War-Score"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r1",
+          "type": "killer",
+          "label": "MVP Killer"
         }
       ]
     },
@@ -7582,11 +8098,43 @@
         }
       ]
     },
+    "tRayQ1": {
+      "mvpMedic": 3,
+      "mvpKiller": 0,
+      "mvpDamage": 0,
+      "antiDeath": 0,
+      "awards": [
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "26-nklv-lk-2",
+          "day": 26,
+          "opp": "LK",
+          "round": "r2",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
+          "type": "medic",
+          "label": "MVP Medic"
+        }
+      ]
+    },
     "tank2284": {
       "mvpMedic": 0,
-      "mvpKiller": 1,
-      "mvpDamage": 1,
-      "antiDeath": 1,
+      "mvpKiller": 2,
+      "mvpDamage": 2,
+      "antiDeath": 2,
       "awards": [
         {
           "matchId": "10-nklv-2",
@@ -7611,6 +8159,30 @@
           "round": "r1",
           "type": "damage",
           "label": "MVP War-Score"
+        },
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "5-fal-2",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "5-fal",
+          "day": null,
+          "opp": "FAL",
+          "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
         }
       ]
     },
@@ -7650,7 +8222,7 @@
       "mvpMedic": 2,
       "mvpKiller": 0,
       "mvpDamage": 0,
-      "antiDeath": 1,
+      "antiDeath": 2,
       "awards": [
         {
           "matchId": "04-avg",
@@ -7675,6 +8247,14 @@
           "round": "r1",
           "type": "medic",
           "label": "MVP Medic"
+        },
+        {
+          "matchId": "4-ra",
+          "day": null,
+          "opp": "RA",
+          "round": "r2",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
         }
       ]
     },
@@ -7695,7 +8275,7 @@
       ]
     },
     "Башмак в клетке": {
-      "mvpMedic": 2,
+      "mvpMedic": 3,
       "mvpKiller": 0,
       "mvpDamage": 0,
       "antiDeath": 0,
@@ -7712,6 +8292,14 @@
           "matchId": "25-nklv-huh",
           "day": 25,
           "opp": "ХУХ",
+          "round": "r1",
+          "type": "medic",
+          "label": "MVP Medic"
+        },
+        {
+          "matchId": "5-nklv-aut",
+          "day": null,
+          "opp": "AuT",
           "round": "r1",
           "type": "medic",
           "label": "MVP Medic"
@@ -7913,6 +8501,22 @@
           "day": 13,
           "opp": "FAL",
           "round": "r2",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        }
+      ]
+    },
+    "гундрик (no prime)": {
+      "mvpMedic": 0,
+      "mvpKiller": 0,
+      "mvpDamage": 0,
+      "antiDeath": 1,
+      "awards": [
+        {
+          "matchId": "26-nklv-lk",
+          "day": 26,
+          "opp": "LK",
+          "round": "r1",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
         }
