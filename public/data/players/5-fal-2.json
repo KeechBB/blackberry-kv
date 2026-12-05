@@ -1,0 +1,477 @@
+{
+  "matchId": "5-fal-2",
+  "opp": "FAL",
+  "note": "Авто из логов TR · FCL ARENA #3 (TR3) · сумма 82:48 (R1 82:0 · R2 0:48) · source=tr-cw-from-train-misfire",
+  "source": "tr-cw-from-train-misfire",
+  "server": "FCL ARENA #3 (TR3)",
+  "map": "FCL Sanxian",
+  "r1": [
+    {
+      "nick": "tank2284",
+      "res": 0,
+      "nok": 6,
+      "kills": 6,
+      "deaths": 2,
+      "dmg": 2668,
+      "vehicleKills": 0,
+      "steamId": "76561198994483521"
+    },
+    {
+      "nick": "bambozy",
+      "res": 1,
+      "nok": 5,
+      "kills": 6,
+      "deaths": 2,
+      "dmg": 2345,
+      "vehicleKills": 0,
+      "steamId": "76561199165379598"
+    },
+    {
+      "nick": "KingOfLobs",
+      "res": 0,
+      "nok": 4,
+      "kills": 4,
+      "deaths": 2,
+      "dmg": 1549,
+      "vehicleKills": 0,
+      "steamId": "76561199802004249"
+    },
+    {
+      "nick": "Bezdarb",
+      "res": 1,
+      "nok": 5,
+      "kills": 3,
+      "deaths": 2,
+      "dmg": 1399,
+      "vehicleKills": 0,
+      "steamId": "76561198168287561"
+    },
+    {
+      "nick": "KTO--TO",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 1,
+      "dmg": 1034,
+      "vehicleKills": 0,
+      "steamId": "76561199588402593"
+    },
+    {
+      "nick": "LordWolf",
+      "res": 0,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 2,
+      "dmg": 990,
+      "vehicleKills": 0,
+      "steamId": "76561198048982531"
+    },
+    {
+      "nick": "Scorpion",
+      "res": 0,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 1,
+      "dmg": 486,
+      "vehicleKills": 0,
+      "steamId": "76561198646583742"
+    },
+    {
+      "nick": "Trigger",
+      "res": 0,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 0,
+      "dmg": 362,
+      "vehicleKills": 0,
+      "steamId": "76561199667564948"
+    },
+    {
+      "nick": "Animo",
+      "res": 1,
+      "nok": 1,
+      "kills": 0,
+      "deaths": 2,
+      "dmg": 186,
+      "vehicleKills": 0,
+      "steamId": "76561198866735383"
+    },
+    {
+      "nick": "Rodnoi",
+      "res": 1,
+      "nok": 1,
+      "kills": 0,
+      "deaths": 3,
+      "dmg": 186,
+      "vehicleKills": 0,
+      "steamId": "76561198772474548"
+    },
+    {
+      "nick": "Chim_Chopa",
+      "res": 1,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 0,
+      "dmg": 0,
+      "vehicleKills": 0,
+      "steamId": "76561198061331130"
+    },
+    {
+      "nick": "MORBIUS",
+      "res": 4,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 0,
+      "dmg": 0,
+      "vehicleKills": 0,
+      "steamId": "76561199385178089"
+    }
+  ],
+  "r2": [
+    {
+      "nick": "Animo",
+      "res": 0,
+      "nok": 13,
+      "kills": 11,
+      "deaths": 1,
+      "dmg": 4396,
+      "vehicleKills": 0,
+      "steamId": "76561198866735383"
+    },
+    {
+      "nick": "LordWolf",
+      "res": 0,
+      "nok": 10,
+      "kills": 6,
+      "deaths": 5,
+      "dmg": 3289,
+      "vehicleKills": 0,
+      "steamId": "76561198048982531"
+    },
+    {
+      "nick": "tank2284",
+      "res": 4,
+      "nok": 6,
+      "kills": 5,
+      "deaths": 3,
+      "dmg": 1800,
+      "vehicleKills": 0,
+      "steamId": "76561198994483521"
+    },
+    {
+      "nick": "Trigger",
+      "res": 0,
+      "nok": 5,
+      "kills": 5,
+      "deaths": 4,
+      "dmg": 1720,
+      "vehicleKills": 0,
+      "steamId": "76561199667564948"
+    },
+    {
+      "nick": "Chim_Chopa",
+      "res": 2,
+      "nok": 6,
+      "kills": 3,
+      "deaths": 3,
+      "dmg": 1470,
+      "vehicleKills": 0,
+      "steamId": "76561198061331130"
+    },
+    {
+      "nick": "Scorpion",
+      "res": 0,
+      "nok": 2,
+      "kills": 3,
+      "deaths": 7,
+      "dmg": 960,
+      "vehicleKills": 0,
+      "steamId": "76561198646583742"
+    },
+    {
+      "nick": "bambozy",
+      "res": 0,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 9,
+      "dmg": 651,
+      "vehicleKills": 0,
+      "steamId": "76561199165379598"
+    },
+    {
+      "nick": "MORBIUS",
+      "res": 5,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 4,
+      "dmg": 360,
+      "vehicleKills": 0,
+      "steamId": "76561199385178089"
+    },
+    {
+      "nick": "Bezdarb",
+      "res": 7,
+      "nok": 1,
+      "kills": 0,
+      "deaths": 7,
+      "dmg": 180,
+      "vehicleKills": 0,
+      "steamId": "76561198168287561"
+    },
+    {
+      "nick": "KTO--TO",
+      "res": 0,
+      "nok": 1,
+      "kills": 0,
+      "deaths": 6,
+      "dmg": 180,
+      "vehicleKills": 0,
+      "steamId": "76561199588402593"
+    },
+    {
+      "nick": "KingOfLobs",
+      "res": 1,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 4,
+      "dmg": 0,
+      "vehicleKills": 0,
+      "steamId": "76561199802004249"
+    },
+    {
+      "nick": "Rodnoi",
+      "res": 5,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 4,
+      "dmg": 0,
+      "vehicleKills": 0,
+      "steamId": "76561198772474548"
+    }
+  ],
+  "oppR1": [
+    {
+      "nick": "Ermak",
+      "res": 0,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 2,
+      "dmg": 1700,
+      "vehicleKills": 0,
+      "steamId": "76561198103658633"
+    },
+    {
+      "nick": "metadone",
+      "res": 2,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 1,
+      "dmg": 1049,
+      "vehicleKills": 0,
+      "steamId": "76561199477601297"
+    },
+    {
+      "nick": "Рождён ГрИбоМ",
+      "res": 1,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 4,
+      "dmg": 878,
+      "vehicleKills": 0,
+      "steamId": "76561199570864985"
+    },
+    {
+      "nick": "Whitesnake",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 4,
+      "dmg": 840,
+      "vehicleKills": 0,
+      "steamId": "76561197982947616"
+    },
+    {
+      "nick": "Cmgeq",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 2,
+      "dmg": 792,
+      "vehicleKills": 0,
+      "steamId": "76561198803108931"
+    },
+    {
+      "nick": "Ximic_vasy",
+      "res": 0,
+      "nok": 4,
+      "kills": 2,
+      "deaths": 2,
+      "dmg": 780,
+      "vehicleKills": 0,
+      "steamId": "76561198884606039"
+    },
+    {
+      "nick": "RUSLAN4IK",
+      "res": 1,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 4,
+      "dmg": 540,
+      "vehicleKills": 0,
+      "steamId": "76561199274968205"
+    },
+    {
+      "nick": "ThrowYaGunz",
+      "res": 1,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 1,
+      "dmg": 540,
+      "vehicleKills": 0,
+      "steamId": "76561198001556051"
+    },
+    {
+      "nick": "СИЛА",
+      "res": 0,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 3,
+      "dmg": 540,
+      "vehicleKills": 0,
+      "steamId": "76561198035683410"
+    },
+    {
+      "nick": "Who am I",
+      "res": 0,
+      "nok": 2,
+      "kills": 0,
+      "deaths": 3,
+      "dmg": 115,
+      "vehicleKills": 0,
+      "steamId": "76561198783744515"
+    },
+    {
+      "nick": "♛FAL♛ Rasco_Banelli (Twitch)",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 0,
+      "dmg": 0,
+      "vehicleKills": 0,
+      "steamId": "76561198125179605"
+    }
+  ],
+  "oppR2": [
+    {
+      "nick": "Whitesnake",
+      "res": 0,
+      "nok": 19,
+      "kills": 15,
+      "deaths": 4,
+      "dmg": 6362,
+      "vehicleKills": 0,
+      "steamId": "76561197982947616"
+    },
+    {
+      "nick": "RUSLAN4IK",
+      "res": 0,
+      "nok": 11,
+      "kills": 9,
+      "deaths": 6,
+      "dmg": 4042,
+      "vehicleKills": 0,
+      "steamId": "76561199274968205"
+    },
+    {
+      "nick": "Ermak",
+      "res": 0,
+      "nok": 10,
+      "kills": 8,
+      "deaths": 3,
+      "dmg": 3188,
+      "vehicleKills": 0,
+      "steamId": "76561198103658633"
+    },
+    {
+      "nick": "СИЛА",
+      "res": 1,
+      "nok": 9,
+      "kills": 6,
+      "deaths": 1,
+      "dmg": 2988,
+      "vehicleKills": 0,
+      "steamId": "76561198035683410"
+    },
+    {
+      "nick": "Ximic_vasy",
+      "res": 0,
+      "nok": 6,
+      "kills": 6,
+      "deaths": 4,
+      "dmg": 2068,
+      "vehicleKills": 0,
+      "steamId": "76561198884606039"
+    },
+    {
+      "nick": "Who am I",
+      "res": 0,
+      "nok": 7,
+      "kills": 5,
+      "deaths": 2,
+      "dmg": 1996,
+      "vehicleKills": 0,
+      "steamId": "76561198783744515"
+    },
+    {
+      "nick": "metadone",
+      "res": 0,
+      "nok": 3,
+      "kills": 3,
+      "deaths": 1,
+      "dmg": 1164,
+      "vehicleKills": 0,
+      "steamId": "76561199477601297"
+    },
+    {
+      "nick": "Cmgeq",
+      "res": 4,
+      "nok": 6,
+      "kills": 2,
+      "deaths": 7,
+      "dmg": 1564,
+      "vehicleKills": 0,
+      "steamId": "76561198803108931"
+    },
+    {
+      "nick": "ThrowYaGunz",
+      "res": 0,
+      "nok": 5,
+      "kills": 2,
+      "deaths": 3,
+      "dmg": 1262,
+      "vehicleKills": 0,
+      "steamId": "76561198001556051"
+    },
+    {
+      "nick": "Рождён ГрИбоМ",
+      "res": 8,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 3,
+      "dmg": 0,
+      "vehicleKills": 0,
+      "steamId": "76561199570864985"
+    },
+    {
+      "nick": "♛FAL♛ Rasco_Banelli (Twitch)",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 1,
+      "dmg": 0,
+      "vehicleKills": 0,
+      "steamId": "76561198125179605"
+    }
+  ],
+  "mode": "FCL"
+}

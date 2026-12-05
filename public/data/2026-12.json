@@ -43,8 +43,8 @@
     {
       "id": "5-fal",
       "day": 5,
-      "timeMsk": "18:00",
-      "timeUtc": "15:00",
+      "timeMsk": "18:30",
+      "timeUtc": "15:30",
       "opp": "FAL",
       "map": "FCL_8x8_Narva_v1",
       "size": "12v12",
@@ -52,7 +52,7 @@
       "rules": "FCL",
       "stack": "Junior",
       "status": "upcoming",
-      "note": "Junior · FCL · FCL_8x8_Narva_v1 · 12v12 · 18:00 · сервер FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "note": "Junior · FCL Narva · 12v12 · FCL ARENA #3 · R1 идёт · TR3",
       "mode": "FCL"
     },
     {
@@ -66,10 +66,13 @@
       "server": "FCL ARENA #3",
       "rules": "FCL",
       "stack": "Junior",
-      "status": "upcoming",
-      "note": "Junior · FCL Sanxian · 12v12 · FCL ARENA #3 · R1 0:82 (BB RGF / FAL USA) · R2 идёт · TR3",
+      "status": "win",
+      "note": "Junior · FCL Sanxian · TR3 · сумма 82:48 (82:0 · 0:48) · встреча 2–0 · авто обе команды",
       "mode": "FCL",
-      "r1": "0:82"
+      "r1": "82:0",
+      "r2": "0:48",
+      "meeting": "2–0",
+      "playersUrl": "data/players/5-fal-2.json"
     },
     {
       "id": "5-nklv-aut",
