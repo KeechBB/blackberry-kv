@@ -1,0 +1,318 @@
+{
+  "matchId": "5-nklv-aut",
+  "clan": "NKLV",
+  "opp": "AuT",
+  "note": "чужой КВ · CSL Skorpo Skirmish v1 · BSS Custom 2 · 19:00 · R1 AuT win · NKLV 0 тикетов · тикеты AuT со вкладки СЧЁТ не видны · CAM skip · NO SCOUT · NO MEETINGS",
+  "server": "BSS Custom 2",
+  "map": "CSL Skorpo Skirmish v1",
+  "r1": [
+    {
+      "nick": "Bear",
+      "res": 2,
+      "nok": 4,
+      "kills": 3,
+      "deaths": 6,
+      "dmg": 80
+    },
+    {
+      "nick": "Карась",
+      "res": 1,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 6,
+      "dmg": 160
+    },
+    {
+      "nick": "9 Days",
+      "res": 1,
+      "nok": 8,
+      "kills": 4,
+      "deaths": 8,
+      "dmg": 180
+    },
+    {
+      "nick": "Sceef the Maid",
+      "res": 0,
+      "nok": 4,
+      "kills": 2,
+      "deaths": 9,
+      "dmg": 95
+    },
+    {
+      "nick": "Водитель по губа",
+      "res": 8,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 6,
+      "dmg": 75
+    },
+    {
+      "nick": "KeelThas",
+      "res": 0,
+      "nok": 3,
+      "kills": 3,
+      "deaths": 6,
+      "dmg": 95
+    },
+    {
+      "nick": "SpokSL",
+      "res": 0,
+      "nok": 7,
+      "kills": 4,
+      "deaths": 3,
+      "dmg": 190
+    },
+    {
+      "nick": "Башмак в клетке",
+      "res": 13,
+      "nok": 5,
+      "kills": 5,
+      "deaths": 2,
+      "dmg": 122
+    },
+    {
+      "nick": "KIM",
+      "res": 2,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 2,
+      "dmg": 105
+    },
+    {
+      "nick": "Eastt",
+      "res": 2,
+      "nok": 7,
+      "kills": 7,
+      "deaths": 6,
+      "dmg": 184
+    },
+    {
+      "nick": "Hampton",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 3,
+      "dmg": 26
+    },
+    {
+      "nick": "little chmony",
+      "res": 1,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 6,
+      "dmg": 34
+    },
+    {
+      "nick": "краб на палочке",
+      "res": 1,
+      "nok": 7,
+      "kills": 3,
+      "deaths": 6,
+      "dmg": 151
+    },
+    {
+      "nick": "Кент",
+      "res": 1,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 9,
+      "dmg": 167
+    },
+    {
+      "nick": "Батя",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 5,
+      "dmg": 24
+    },
+    {
+      "nick": "Gruze",
+      "res": 2,
+      "nok": 5,
+      "kills": 5,
+      "deaths": 4,
+      "dmg": 118
+    },
+    {
+      "nick": "ScoobyMax",
+      "res": 1,
+      "nok": 1,
+      "kills": 2,
+      "deaths": 5,
+      "dmg": 62
+    }
+  ],
+  "oppR1": [
+    {
+      "nick": "SSF LICHER",
+      "res": 1,
+      "nok": 6,
+      "kills": 6,
+      "deaths": 3,
+      "dmg": 128
+    },
+    {
+      "nick": "Gudtoprizrak",
+      "res": 0,
+      "nok": 7,
+      "kills": 5,
+      "deaths": 3,
+      "dmg": 160
+    },
+    {
+      "nick": "Pinkie",
+      "res": 5,
+      "nok": 7,
+      "kills": 3,
+      "deaths": 3,
+      "dmg": 137
+    },
+    {
+      "nick": "vida",
+      "res": 0,
+      "nok": 8,
+      "kills": 4,
+      "deaths": 4,
+      "dmg": 161
+    },
+    {
+      "nick": "VEX",
+      "res": 2,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 3,
+      "dmg": 66
+    },
+    {
+      "nick": "iomayo",
+      "res": 0,
+      "nok": 4,
+      "kills": 2,
+      "deaths": 6,
+      "dmg": 104
+    },
+    {
+      "nick": "шадоу мем",
+      "res": 3,
+      "nok": 6,
+      "kills": 5,
+      "deaths": 4,
+      "dmg": 173
+    },
+    {
+      "nick": "набираю форму",
+      "res": 2,
+      "nok": 20,
+      "kills": 10,
+      "deaths": 2,
+      "dmg": 326
+    },
+    {
+      "nick": "six seven",
+      "res": 0,
+      "nok": 8,
+      "kills": 2,
+      "deaths": 5,
+      "dmg": 156
+    },
+    {
+      "nick": "медоед",
+      "res": 0,
+      "nok": 9,
+      "kills": 6,
+      "deaths": 2,
+      "dmg": 181
+    },
+    {
+      "nick": "PUZ1Ch",
+      "res": 4,
+      "nok": 4,
+      "kills": 4,
+      "deaths": 3,
+      "dmg": 102
+    },
+    {
+      "nick": "ScoreWood",
+      "res": 0,
+      "nok": 6,
+      "kills": 5,
+      "deaths": 4,
+      "dmg": 434,
+      "vehicleKills": 3
+    },
+    {
+      "nick": "AdidasKing2014",
+      "res": 0,
+      "nok": 15,
+      "kills": 11,
+      "deaths": 4,
+      "dmg": 304
+    },
+    {
+      "nick": "jitakuzu",
+      "res": 1,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 5,
+      "dmg": 64
+    },
+    {
+      "nick": "ПУСИDESTROER",
+      "res": 0,
+      "nok": 12,
+      "kills": 7,
+      "deaths": 7,
+      "dmg": 259
+    },
+    {
+      "nick": "houshou marine",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 1,
+      "dmg": 3
+    },
+    {
+      "nick": "radik200",
+      "res": 0,
+      "nok": 28,
+      "kills": 21,
+      "deaths": 0,
+      "dmg": 1779,
+      "vehicleKills": 7
+    }
+  ],
+  "r2": [],
+  "oppR2": [],
+  "mvp": {
+    "r1": {
+      "medic": [
+        "Башмак в клетке"
+      ],
+      "killer": [
+        "Eastt"
+      ],
+      "damage": [
+        "SpokSL"
+      ],
+      "antiDeath": [
+        "Sceef the Maid"
+      ]
+    },
+    "r2": {
+      "medic": [],
+      "killer": [],
+      "damage": [],
+      "antiDeath": []
+    }
+  },
+  "details": {
+    "r1": {
+      "tickets": "0:?",
+      "note": "AuT win · NKLV 0 · точный счёт AuT нужен с ИТОГИ"
+    },
+    "r2": {},
+    "total": {}
+  }
+}
