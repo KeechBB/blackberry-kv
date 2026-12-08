@@ -51,10 +51,13 @@
       "server": "FCL ARENA #3",
       "rules": "FCL",
       "stack": "Junior",
-      "status": "upcoming",
-      "note": "Junior · FCL Narva · TR3 · R1 57:0 (BB USA) · R2 идёт",
+      "status": "win",
+      "note": "Junior · FCL Narva · TR3 · сумма 67:4 (57:0 · 10:4) · встреча 2–0 · авто обе команды",
       "mode": "FCL",
-      "r1": "57:0"
+      "r1": "57:0",
+      "r2": "10:4",
+      "meeting": "2–0",
+      "playersUrl": "data/players/5-fal.json"
     },
     {
       "id": "5-fal-2",
@@ -82,14 +85,18 @@
       "timeUtc": "16:00",
       "clan": "NKLV",
       "opp": "AuT",
-      "map": "CSL_SkorpoSkirmishv1",
+      "map": "CSL Skorpo Skirmish v1",
       "size": "26v26",
-      "server": "FCL ARENA #4",
+      "server": "BSS Custom 2",
       "rules": "CSL",
       "stack": "—",
-      "status": "upcoming",
-      "note": "чужой КВ · NKLV vs AuT · CSL_SkorpoSkirmishv1 · 26v26 · CSL · FCL ARENA #4 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
-      "mode": "CSL"
+      "status": "lose",
+      "note": "чужой КВ · NKLV vs AuT · CSL Skorpo Skirmish v1 · 26v26 · CSL · BSS Custom 2 · R1 0:? AuT · R2 0:186 AuT · сумма тикетов за AuT · раунды 0–2 · встреча 0–2 · R2 стата частичная · NO SCOUT · NO MEETINGS",
+      "mode": "CSL",
+      "r1": "0:?",
+      "playersUrl": "data/players/5-nklv-aut.json",
+      "r2": "0:186",
+      "meeting": "0–2"
     },
     {
       "id": "5-a-brt",
@@ -122,6 +129,39 @@
       "status": "upcoming",
       "note": "чужой КВ · A vs BRT · FCL_8x8_Sumary_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
       "mode": "FCL"
+    },
+    {
+      "id": "9-lk",
+      "day": 9,
+      "timeMsk": "20:00",
+      "timeUtc": "17:00",
+      "opp": "LK",
+      "map": "CSL_ChoraSkirmishv1",
+      "size": "20v20",
+      "server": "FCL ARENA",
+      "rules": "CSL",
+      "stack": "Main",
+      "status": "upcoming",
+      "note": "Main · CSL · CSL_ChoraSkirmishv1 · 20v20 · 20:00 · сервер FCL ARENA · заявка · NO SCOUT · NO MEETINGS",
+      "mode": "CSL"
+    },
+    {
+      "id": "13-rfs",
+      "day": 13,
+      "timeMsk": "19:00",
+      "timeUtc": "16:00",
+      "opp": "RFS",
+      "map": "Sanxian_AAS_v2",
+      "size": "48v48",
+      "server": "Any",
+      "rules": "ANY",
+      "stack": "Main",
+      "status": "upcoming",
+      "note": "Main · ANY · Sanxian_AAS_v2 · 48v48 · 19:00 · сервер Any · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "ANY",
+      "r1": "",
+      "r2": "",
+      "meeting": "—"
     }
   ]
 }

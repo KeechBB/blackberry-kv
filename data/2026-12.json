@@ -129,6 +129,39 @@
       "status": "upcoming",
       "note": "чужой КВ · A vs BRT · FCL_8x8_Sumary_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
       "mode": "FCL"
+    },
+    {
+      "id": "9-lk",
+      "day": 9,
+      "timeMsk": "20:00",
+      "timeUtc": "17:00",
+      "opp": "LK",
+      "map": "CSL_ChoraSkirmishv1",
+      "size": "20v20",
+      "server": "FCL ARENA",
+      "rules": "CSL",
+      "stack": "Main",
+      "status": "upcoming",
+      "note": "Main · CSL · CSL_ChoraSkirmishv1 · 20v20 · 20:00 · сервер FCL ARENA · заявка · NO SCOUT · NO MEETINGS",
+      "mode": "CSL"
+    },
+    {
+      "id": "13-rfs",
+      "day": 13,
+      "timeMsk": "19:00",
+      "timeUtc": "16:00",
+      "opp": "RFS",
+      "map": "Sanxian_AAS_v2",
+      "size": "48v48",
+      "server": "Any",
+      "rules": "ANY",
+      "stack": "Main",
+      "status": "upcoming",
+      "note": "Main · ANY · Sanxian_AAS_v2 · 48v48 · 19:00 · сервер Any · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
+      "mode": "ANY",
+      "r1": "",
+      "r2": "",
+      "meeting": "—"
     }
   ]
 }
