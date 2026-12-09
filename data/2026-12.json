@@ -140,10 +140,13 @@
       "size": "20v20",
       "server": "FCL ARENA",
       "rules": "CSL",
-      "stack": "Main",
-      "status": "upcoming",
-      "note": "Main · CSL · CSL_ChoraSkirmishv1 · 20v20 · 20:00 · сервер FCL ARENA · заявка · NO SCOUT · NO MEETINGS",
-      "mode": "CSL"
+      "stack": "Junior",
+      "status": "win",
+      "note": "Junior · CSL · CSL_ChoraSkirmishv1 · TR4 · сумма 127:0 (84:0 · 43:0) · встреча 2–0",
+      "mode": "CSL",
+      "r1": "84:0",
+      "r2": "43:0",
+      "meeting": "2–0"
     },
     {
       "id": "12-alpha-брт",
