@@ -110,9 +110,10 @@
       "server": "FCL ARENA #3",
       "rules": "FCL",
       "stack": "—",
-      "status": "upcoming",
-      "note": "чужой КВ · A vs BRT · FCL_8x8_Narva_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
-      "mode": "FCL"
+      "status": "move",
+      "note": "чужой КВ · A vs BRT · FCL_8x8_Narva_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS · перенос → 12.12",
+      "mode": "FCL",
+      "movedTo": "12-alpha-брт-2"
     },
     {
       "id": "5-a-brt-2",
@@ -126,9 +127,10 @@
       "server": "FCL ARENA #3",
       "rules": "FCL",
       "stack": "—",
-      "status": "upcoming",
-      "note": "чужой КВ · A vs BRT · FCL_8x8_Sumary_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS",
-      "mode": "FCL"
+      "status": "move",
+      "note": "чужой КВ · A vs BRT · FCL_8x8_Sumary_v1 · 8v8 · FCL · FCL ARENA #3 · заявка (сайт · Рега КВ) · NO SCOUT · NO MEETINGS · перенос → 12.12",
+      "mode": "FCL",
+      "movedTo": "12-alpha-брт"
     },
     {
       "id": "9-lk",
