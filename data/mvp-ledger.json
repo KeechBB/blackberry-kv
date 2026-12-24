@@ -1564,8 +1564,22 @@
       "id": "15-nklv-lk",
       "day": 15,
       "opp": "LK",
-      "meeting": null,
+      "meeting": "2–0",
       "r1": {
+        "medic": [
+          "ScoobyMax"
+        ],
+        "killer": [
+          "KIM"
+        ],
+        "damage": [
+          "KIM"
+        ],
+        "antiDeath": [
+          "hennow"
+        ]
+      },
+      "r2": {
         "medic": [
           "Sceef the Maid"
         ],
@@ -1578,12 +1592,6 @@
         "antiDeath": [
           "Sceef the Maid"
         ]
-      },
-      "r2": {
-        "medic": [],
-        "killer": [],
-        "damage": [],
-        "antiDeath": []
       }
     },
     {
@@ -5090,8 +5098,8 @@
     },
     "KIM": {
       "mvpMedic": 0,
-      "mvpKiller": 3,
-      "mvpDamage": 3,
+      "mvpKiller": 4,
+      "mvpDamage": 4,
       "antiDeath": 0,
       "awards": [
         {
@@ -5120,6 +5128,22 @@
         },
         {
           "matchId": "15-nklv-lk-2",
+          "day": 15,
+          "opp": "LK",
+          "round": "r1",
+          "type": "damage",
+          "label": "MVP War-Score"
+        },
+        {
+          "matchId": "15-nklv-lk",
+          "day": 15,
+          "opp": "LK",
+          "round": "r1",
+          "type": "killer",
+          "label": "MVP Killer"
+        },
+        {
+          "matchId": "15-nklv-lk",
           "day": 15,
           "opp": "LK",
           "round": "r1",
@@ -7122,7 +7146,7 @@
           "matchId": "15-nklv-lk",
           "day": 15,
           "opp": "LK",
-          "round": "r1",
+          "round": "r2",
           "type": "medic",
           "label": "MVP Medic"
         },
@@ -7130,7 +7154,7 @@
           "matchId": "15-nklv-lk",
           "day": 15,
           "opp": "LK",
-          "round": "r1",
+          "round": "r2",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
         },
@@ -7149,6 +7173,22 @@
           "round": "r1",
           "type": "antiDeath",
           "label": "Anti-MVP Death"
+        }
+      ]
+    },
+    "ScoobyMax": {
+      "mvpMedic": 1,
+      "mvpKiller": 0,
+      "mvpDamage": 0,
+      "antiDeath": 0,
+      "awards": [
+        {
+          "matchId": "15-nklv-lk",
+          "day": 15,
+          "opp": "LK",
+          "round": "r1",
+          "type": "medic",
+          "label": "MVP Medic"
         }
       ]
     },
@@ -9164,7 +9204,7 @@
       "mvpMedic": 0,
       "mvpKiller": 3,
       "mvpDamage": 2,
-      "antiDeath": 3,
+      "antiDeath": 4,
       "awards": [
         {
           "matchId": "15-nklv-lk-2",
@@ -9179,6 +9219,14 @@
           "day": 15,
           "opp": "LK",
           "round": "r1",
+          "type": "antiDeath",
+          "label": "Anti-MVP Death"
+        },
+        {
+          "matchId": "15-nklv-lk",
+          "day": 15,
+          "opp": "LK",
+          "round": "r2",
           "type": "killer",
           "label": "MVP Killer"
         },
@@ -9186,7 +9234,7 @@
           "matchId": "15-nklv-lk",
           "day": 15,
           "opp": "LK",
-          "round": "r1",
+          "round": "r2",
           "type": "damage",
           "label": "MVP War-Score"
         },

@@ -221,11 +221,13 @@
       "server": "LK Training",
       "rules": "FCL",
       "stack": "—",
-      "status": "upcoming",
-      "note": "чужой КВ · NKLV vs LK · FCL Sumari · 10v10 · FCL · LK Training · раунды 3–4 · R1 19:22 · второй раунд Sumari без скрина · NO SCOUT · NO MEETINGS",
+      "status": "win",
+      "note": "чужой КВ · NKLV vs LK · FCL Sumari · 10v10 · FCL · LK Training · раунды 3–4 · R1 18:13 · R2 19:22 · сумма 37:35 · раунды 1–1 · встреча 2–0 · NO SCOUT · NO MEETINGS",
       "mode": "FCL",
-      "r1": "19:22",
-      "playersUrl": "data/players/15-nklv-lk.json"
+      "r1": "18:13",
+      "playersUrl": "data/players/15-nklv-lk.json",
+      "r2": "19:22",
+      "meeting": "2–0"
     },
     {
       "id": "15-nklv-lk-2",
