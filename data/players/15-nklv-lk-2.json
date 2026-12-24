@@ -1,0 +1,359 @@
+{
+  "matchId": "15-nklv-lk-2",
+  "clan": "NKLV",
+  "opp": "LK",
+  "note": "чужой КВ · FCL BlackCoast v1 вместо AlBasrah · LK Training · сумма 13:124 (0:61 · 13:63) · LK 2–0 · Батя cam skip · R2 Antohka220 cam skip",
+  "server": "LK Training",
+  "map": "FCL BlackCoast v1",
+  "mode": "FCL",
+  "r1": [
+    {
+      "nick": "SpokSL",
+      "res": 0,
+      "nok": 5,
+      "kills": 5,
+      "deaths": 3,
+      "dmg": 122
+    },
+    {
+      "nick": "Gruze",
+      "res": 0,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 2,
+      "dmg": 53
+    },
+    {
+      "nick": "Bear",
+      "res": 2,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 5,
+      "dmg": 45
+    },
+    {
+      "nick": "Antohka220",
+      "res": 1,
+      "nok": 4,
+      "kills": 3,
+      "deaths": 4,
+      "dmg": 101
+    },
+    {
+      "nick": "[RU]KRIPerOK",
+      "res": 1,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 4,
+      "dmg": 63
+    },
+    {
+      "nick": "Hampton",
+      "res": 0,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 3,
+      "dmg": 71
+    },
+    {
+      "nick": "KIM",
+      "res": 1,
+      "nok": 12,
+      "kills": 12,
+      "deaths": 2,
+      "dmg": 259
+    },
+    {
+      "nick": "hennow",
+      "res": 0,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 2,
+      "dmg": 0
+    },
+    {
+      "nick": "Sceef the Maid",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 4,
+      "dmg": 27
+    },
+    {
+      "nick": "ScoobyMax",
+      "res": 0,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 1,
+      "dmg": 70
+    }
+  ],
+  "r2": [
+    {
+      "nick": "SpokSL",
+      "res": 1,
+      "nok": 8,
+      "kills": 6,
+      "deaths": 3,
+      "dmg": 179
+    },
+    {
+      "nick": "Bear",
+      "res": 7,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 3,
+      "dmg": 122
+    },
+    {
+      "nick": "Gruze",
+      "res": 0,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 0,
+      "dmg": 525
+    },
+    {
+      "nick": "KIM",
+      "res": 1,
+      "nok": 6,
+      "kills": 6,
+      "deaths": 4,
+      "dmg": 152
+    },
+    {
+      "nick": "hennow",
+      "res": 0,
+      "nok": 9,
+      "kills": 8,
+      "deaths": 3,
+      "dmg": 235
+    },
+    {
+      "nick": "ScoobyMax",
+      "res": 3,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 4,
+      "dmg": 58
+    },
+    {
+      "nick": "Sceef the Maid",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 0,
+      "dmg": 506
+    },
+    {
+      "nick": "[RU]KRIPerOK",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 6,
+      "dmg": 79
+    },
+    {
+      "nick": "Hampton",
+      "res": 0,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 5,
+      "dmg": 83
+    }
+  ],
+  "oppR1": [
+    {
+      "nick": "Hugo",
+      "res": 0,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 1,
+      "dmg": 48
+    },
+    {
+      "nick": "Limbo",
+      "res": 0,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 2,
+      "dmg": 110
+    },
+    {
+      "nick": "Vagon Smerti",
+      "res": 0,
+      "nok": 2,
+      "kills": 2,
+      "deaths": 3,
+      "dmg": 51
+    },
+    {
+      "nick": "ney",
+      "res": 1,
+      "nok": 7,
+      "kills": 6,
+      "deaths": 2,
+      "dmg": 140
+    },
+    {
+      "nick": "Ske-let",
+      "res": 1,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 8,
+      "dmg": 92
+    },
+    {
+      "nick": "KLEVER",
+      "res": 1,
+      "nok": 1,
+      "kills": 1,
+      "deaths": 0,
+      "dmg": 31
+    },
+    {
+      "nick": "Barbie",
+      "res": 0,
+      "nok": 9,
+      "kills": 7,
+      "deaths": 2,
+      "dmg": 196
+    },
+    {
+      "nick": "Golden_Fors",
+      "res": 0,
+      "nok": 2,
+      "kills": 1,
+      "deaths": 4,
+      "dmg": 42
+    },
+    {
+      "nick": "Миша Навальный",
+      "res": 0,
+      "nok": 6,
+      "kills": 5,
+      "deaths": 3,
+      "dmg": 151
+    },
+    {
+      "nick": "[rus]Wroirst",
+      "res": 0,
+      "nok": 4,
+      "kills": 2,
+      "deaths": 6,
+      "dmg": 115
+    }
+  ],
+  "oppR2": [
+    {
+      "nick": "ney",
+      "res": 1,
+      "nok": 8,
+      "kills": 4,
+      "deaths": 5,
+      "dmg": 177
+    },
+    {
+      "nick": "Barbie",
+      "res": 0,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 5,
+      "dmg": 153
+    },
+    {
+      "nick": "KLEVER",
+      "res": 3,
+      "nok": 3,
+      "kills": 1,
+      "deaths": 0,
+      "dmg": 545
+    },
+    {
+      "nick": "Ske-let",
+      "res": 0,
+      "nok": 10,
+      "kills": 6,
+      "deaths": 6,
+      "dmg": 201
+    },
+    {
+      "nick": "Golden_Fors",
+      "res": 0,
+      "nok": 0,
+      "kills": 0,
+      "deaths": 1,
+      "dmg": 17
+    },
+    {
+      "nick": "[rus]Wroirst",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 4,
+      "dmg": 69
+    },
+    {
+      "nick": "Миша Навальный",
+      "res": 1,
+      "nok": 5,
+      "kills": 4,
+      "deaths": 1,
+      "dmg": 102
+    },
+    {
+      "nick": "Hugo",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 1,
+      "dmg": 82
+    },
+    {
+      "nick": "Limbo",
+      "res": 0,
+      "nok": 3,
+      "kills": 3,
+      "deaths": 2,
+      "dmg": 82
+    },
+    {
+      "nick": "Vagon Smerti",
+      "res": 0,
+      "nok": 3,
+      "kills": 2,
+      "deaths": 7,
+      "dmg": 78
+    }
+  ],
+  "mvp": {
+    "r1": {
+      "medic": [
+        "Bear"
+      ],
+      "killer": [
+        "KIM"
+      ],
+      "damage": [
+        "KIM"
+      ],
+      "antiDeath": [
+        "Bear"
+      ]
+    },
+    "r2": {
+      "medic": [
+        "Bear"
+      ],
+      "killer": [
+        "hennow"
+      ],
+      "damage": [
+        "Gruze"
+      ],
+      "antiDeath": [
+        "[RU]KRIPerOK"
+      ]
+    }
+  }
+}
